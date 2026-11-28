@@ -73,6 +73,7 @@ afp.com
 afpforum.com
 afr.com
 afreecatv.com
+agentclientprotocol.com
 agnesb.fr
 agro.hk
 ahcdn.com
@@ -266,6 +267,7 @@ antpool.com
 antspace.dev
 anuneko.com
 anysex.com
+anythingllm.com
 ao3.org
 aobo.com.au
 aofriend.com
@@ -329,11 +331,15 @@ app.tutanota.com
 appadvice.com
 appdownloader.net
 apple-dns.net
+apple-relay.apple.com
+apple-relay.cloudflare.com
 apple-relay.fastly-edge.com
+apple-relay.mask.apple-dns.net
 apple.comscoreresearch.com
 apple.news
 applecensorship.com
 applemusic.com
+apps.mzstatic.com
 appsgenaiserver-pa.clients.google.com
 appsgenaiserver-pa.clients6.google.com
 appsgenaiserver-pa.googleapis.com
@@ -368,6 +374,7 @@ army.mil
 arstechnica.net
 art4tibet1998.org
 arte.tv
+artificialanalysis.ai
 artofpeacefoundation.org
 artstation.com
 artsy.net
@@ -1209,6 +1216,7 @@ claudemcpcontent.com
 claudepages.dev
 claudestudio.com
 claudeusercontent.com
+clawhub.ai
 clb.org.hk
 cleansite.biz
 cleansite.info
@@ -1287,6 +1295,7 @@ code1984.com
 codeium.com
 codeiumdata.com
 coderabbit.ai
+coderabbit.gallery.vsassets.io
 codeshare.io
 codeskulptor.org
 codewhisperer.us-east-1.amazonaws.com
@@ -1314,6 +1323,7 @@ collateralmurder.org
 comedycentral.com
 comefromchina.com
 comfy.org
+comfyci.org
 comfyregistry.org
 comic-mega.me
 commandarms.com
@@ -1336,6 +1346,7 @@ contactmagazine.net
 content.jwplatform.com
 content.office.net
 contest.com
+context7.com
 continue.dev
 control.kochava.com
 convio.net
@@ -1349,8 +1360,12 @@ coolloud.org.tw
 coolncute.com
 coolstuffinc.com
 copilot-proxy.githubusercontent.com
+copilot-stg.com
+copilot-telemetry-service.githubusercontent.com
+copilot-telemetry.githubusercontent.com
 copilot-workspace.githubnext.com
 copilot.cloud.microsoft
+copilot.com
 copilot.microsoft.com
 copilotprodattachments.blob.core.windows.net
 coronavirusnow.com
@@ -1559,6 +1574,8 @@ deepdiscount.com
 deepinfra.com
 deepmind.com
 deepmind.google
+deepwiki.com
+deepwiki.org
 deezer.com
 definebabe.com
 deja.com
@@ -1781,6 +1798,7 @@ doh.sb
 dojin.com
 dok-forum.net
 dokusho-ojikan.jp
+dola.com
 dolc.de
 dolf.org.hk
 dollf.com
@@ -1821,6 +1839,7 @@ dpr.info
 dragonex.io
 dragonsprings.org
 dreamamateurs.com
+dreamgen.com
 drepung.org
 drgan.net
 dribbble.com
@@ -1993,6 +2012,9 @@ enlighten.org.tw
 entermap.com
 entnt.com
 entrust.net
+envato-static.com
+envato.com
+envatousercontent.com
 eonline.com
 epac.to
 episcopalchurch.org
@@ -2708,6 +2730,7 @@ gatecoin.com
 gateway.ai.cloudflare.com
 gateway.bingviz.microsoft.net
 gateway.bingviz.microsoftapp.net
+gateway.icloud.com
 gather.com
 gatherproxy.com
 gati.org.tw
@@ -2949,6 +2972,7 @@ grammaly.com
 grammarly.com
 grandtrial.org
 grangorz.org
+graph.facebook.com
 graph.org
 graphis.ne.jp
 graphql.org
@@ -3311,6 +3335,7 @@ ht.ly
 htkou.net
 htl.li
 html5rocks.com
+http-intake.logs.us5.datadoghq.com
 https443.net
 https443.org
 htx.com
@@ -3513,6 +3538,7 @@ images-gaytube.com
 imageshack.us
 imagevenue.com
 imagezilla.net
+imagine.meta.com
 imago-images.com
 imb.org
 imdb.com
@@ -3892,6 +3918,7 @@ killwall.com
 kilmeadeandfriends.com
 kilo.ai
 kilo.codes
+kimi.ai
 kimootoko.net
 kindle4rss.com
 kindleren.com
@@ -4104,8 +4131,10 @@ live.net
 livecoin.net
 livedoor.jp
 livefilestore.com
+livekit.cloud
 liveleak.com
 livemint.com
+liveperson.net
 livestation.com
 livestream.com
 livevideo.com
@@ -4162,6 +4191,7 @@ lovart.ai
 loved.hk
 lovetvshow.com
 lpsg.com
+lpsnmedia.net
 lrfz.com
 lrip.org
 lsd.org.hk
@@ -4206,6 +4236,7 @@ madou.club
 madrau.com
 madthumbs.com
 magic-net.info
+magnific.com
 mahabodhi.org
 mahjongsoul.com
 maiio.net
@@ -4417,6 +4448,7 @@ mingpaovan.com
 mingshengbao.com
 minhhue.net
 miniforum.org
+minimax.io
 miningpoolhub.com
 ministrybooks.org
 minkch.com
@@ -4502,6 +4534,7 @@ moon.fm
 moonbbs.com
 moonbbs.info
 moonbingo.com
+moonshot.ai
 mooo.com
 moov.hk
 moptt.tw
@@ -4521,6 +4554,7 @@ moves-export.com
 movie.eroterest.net
 moviefap.com
 moviesanywhere.com
+mozilla.ai
 mozilla.org
 moztw.org
 mp3buscador.com
@@ -4905,10 +4939,13 @@ notebooklm-pa.googleapis.com
 notebooklm.google
 notebooklm.google.com
 notebooklm.googleapis.com
+notegpt.io
 notepad-plus-plus.org
 notion.so
 nottinghampost.com
+nousresearch.com
 novafile.com
+novelai.net
 novelasia.com
 novita.ai
 now-ashare.com
@@ -4993,6 +5030,9 @@ nytlog.com
 nytstyle.com
 nzchinese.com
 nzchinese.net.nz
+o1158394.ingest.us.sentry.io
+o33249.ingest.sentry.io
+o33249.ingest.us.sentry.io
 o3o.ca
 oaistatic.com
 oaistatsig.com
@@ -5092,6 +5132,7 @@ openai-api.arkoselabs.com
 openai.com
 openai.com.cdn.cloudflare.net
 openai.org
+openai.qualtrics.com
 openaiapi-site.azureedge.net
 openaiassets.blob.core.windows.net
 openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
@@ -5114,6 +5155,7 @@ openleaks.org
 openrouter.ai
 opensea.io
 opensource.guide
+openspec.dev
 openstreetmap.org
 opentech.fund
 openvpn.net
@@ -5168,6 +5210,7 @@ oxid.it
 oxygen.com
 oyax.com
 oyghan.com
+oystermercury.top
 ozchinese.com
 ozvoice.org
 ozxw.com
@@ -5358,6 +5401,7 @@ pki.goog
 pkqjiasu.com
 pkuanvil.com
 placemix.com
+plannotator.ai
 play-asia.com
 playartifact.com
 playboy.com
@@ -6224,6 +6268,7 @@ spem.at
 spencertipping.com
 spendee.com
 spicevpn.com
+spicywriter.com
 spideroak.com
 spiderpool.com
 spike.com
@@ -6413,6 +6458,7 @@ synapse.org
 syncback.com
 synergyse.com
 synthesia.io
+syntx.ai
 syosetu.com
 sysresccd.org
 sysub.com
@@ -6464,6 +6510,7 @@ taiwantt.org.tw
 taiwanus.net
 taiwanyes.com
 talk853.com
+talkai.info
 talkatone.com
 talkboxapp.com
 talkcc.com
@@ -6480,6 +6527,7 @@ tapanwap.com
 tapatalk.com
 tapbots.com
 tapbots.net
+tapnow.ai
 taptap.io
 taptap.tw
 taragana.com
@@ -6605,6 +6653,7 @@ thehun.net
 theinitium.com
 theintercept.com
 themarvelexperiencetour.com
+themeforest.net
 themoviedb.org
 thenewslens.com
 thepiratebay.ee
@@ -6870,6 +6919,7 @@ trialofccp.org
 trickip.net
 trickip.org
 trimondi.de
+tripo3d.ai
 tron-sg.bytelemon.com
 tronscan.org
 trouw.nl
@@ -7075,6 +7125,7 @@ tynt.com
 typcn.com
 typekit.net
 typepad.com
+typesafe.ai
 typeset.io
 typography.com
 typora.io
@@ -7708,6 +7759,7 @@ wuw.red
 wuyanblog.com
 wwe.com
 wwitv.com
+www.bing.com
 www.lamenhu.com
 www.orchidbbs.com
 www.taup.org.tw
