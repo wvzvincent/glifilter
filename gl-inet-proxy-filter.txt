@@ -87,6 +87,8 @@ ai.developer.meta.com
 ai.google.dev
 ai.meta.com
 ai.studio
+aicode.clients.google.com
+aicode.clients6.google.com
 aicode.googleapis.com
 aida.googleapis.com
 aidc.com.tw
@@ -138,7 +140,9 @@ aliengu.com
 alive.bar
 aljazeera.com
 aljazeera.net
+alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
+alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
 alkasir.com
 all4mom.org
@@ -262,6 +266,7 @@ antigravity-unleash.goog
 antigravity.google
 antigravity.google.com
 antigravity.googleapis.com
+antigravity.static.usercontent.goog
 antiwave.net
 antpool.com
 antspace.dev
@@ -5662,6 +5667,7 @@ quranexplorer.com
 qusi8.net
 qvodzy.org
 qwen.ai
+qwen.com
 qwenlm.ai
 qx.net
 qxbbs.org
@@ -7564,6 +7570,7 @@ weather.com.hk
 web.dev
 web2project.net
 webbang.net
+webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 webevader.org
 webfreer.com
