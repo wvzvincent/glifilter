@@ -77,6 +77,7 @@ agentclientprotocol.com
 agnesb.fr
 agro.hk
 ahcdn.com
+ai-gateway.vercel.sh
 ai-kan.net
 ai-wen.net
 ai.azure.com
@@ -94,6 +95,7 @@ aida.googleapis.com
 aidc.com.tw
 aidemos.meta.com
 aihub.top
+aihubmix.com
 aiosearch.com
 aiph.net
 airasia.com
@@ -299,8 +301,8 @@ api.github.com
 api.githubcopilot.com
 api.groq.com
 api.imem.app
+api.inferera.com
 api.jetbrains.ai
-api.microsoftapp.net
 api.mixpanel.com
 api.moomoobull.com
 api.msn.com
@@ -832,6 +834,7 @@ budaedu.org
 buddhanet.com.tw
 buddhistchannel.tv
 buffered.com
+build.nvidia.com
 bullguard.com
 bullog.org
 bullogger.com
@@ -1002,6 +1005,7 @@ cdn.growthbook.io
 cdn.optimizely.com
 cdn.segment.com
 cdn.usefathom.com
+cdn.workos.com
 cdnews.com.tw
 cdnst.net
 cdp1989.org
@@ -1365,6 +1369,7 @@ coolloud.org.tw
 coolncute.com
 coolstuffinc.com
 copilot-proxy.githubusercontent.com
+copilot-reports.github.com
 copilot-stg.com
 copilot-telemetry-service.githubusercontent.com
 copilot-telemetry.githubusercontent.com
@@ -1582,6 +1587,7 @@ deepmind.google
 deepwiki.com
 deepwiki.org
 deezer.com
+default.exp-tas.com
 definebabe.com
 deja.com
 delcamp.net
@@ -2331,6 +2337,7 @@ forthethrone.com
 forum.omy.sg
 forum4hk.com
 forums-free.com
+forwarder.workos.com
 fotile.me
 fountmedia.io
 fourface.nodesnoop.com
@@ -2605,6 +2612,7 @@ from-pr.com
 from-sd.com
 fromchinatousa.net
 frommel.net
+frontend-apps-multi-region.workos.com
 frontlinedefenders.org
 frootvpn.com
 froth.zone
@@ -3541,6 +3549,7 @@ imageflea.com
 imageglass.org
 images-daznservices-com.cdn.ampproject.org
 images-gaytube.com
+images.workoscdn.com
 imageshack.us
 imagevenue.com
 imagezilla.net
@@ -3564,7 +3573,6 @@ impp.mn
 improd.works
 imtoken.fans
 in-disguise.com
-in.appcenter.ms
 in.com
 in99.org
 incapdns.net
@@ -3604,6 +3612,7 @@ instanthq.com
 instapaper.com
 institut-tibetain.org
 instructables.com
+integrate.api.nvidia.com
 inter.iqiyi.com
 interactivebrokers.com
 intercom.io
@@ -3831,6 +3840,7 @@ jpopforum.net
 jqueryui.com
 js-agent.newrelic.com
 js.revsci.net
+js.stripe.com
 jsdelivr.net
 jshell.net
 jshint.com
@@ -3950,6 +3960,7 @@ kknews.cc
 kktix.com
 kktv.com.tw
 kktv.me
+kling.ai
 klip.me
 kmplayer.com
 kmuh.org.tw
@@ -5185,6 +5196,7 @@ orgfree.com
 oricon.co.jp
 orient-doll.com
 orientaldaily.com.my
+origin-tracker.githubusercontent.com
 originalhulu.com
 orkut.com
 orlandohurricane.com
@@ -5526,7 +5538,13 @@ privoxy.org
 proactivebackend-pa.googleapis.com
 procopytips.com
 prod.hjholdings.tv
+production-copilot-host-austriaeast.webpubsub.azure.com
+production-copilot-host-centralus-02.webpubsub.azure.com
+production-copilot-host-centralus.webpubsub.azure.com
+production-copilot-host-eastasia.webpubsub.azure.com
 production-copilot-host-westus.webpubsub.azure.com
+production-copilot-host-westus3.webpubsub.azure.com
+production-copilot-host.webpubsub.azure.com
 production-openaicom-storage.azureedge.net
 project-syndicate.org
 prompthero.com
@@ -5976,7 +5994,6 @@ segment.io
 sehuatang.net
 sehuatang.org
 sejie.com
-self.events.data.microsoft.com
 sellclassics.com
 sendsmtp.com
 sendspace.com
@@ -5994,6 +6011,7 @@ sesawe.org
 sethwklein.net
 setn.com
 settv.com.tw
+setup.workos.com
 sevenload.com
 sex-11.com
 sex.com
@@ -7455,6 +7473,7 @@ voxfieldguide.com
 voxmedia.com
 voxops.net
 voy.com
+voyageai.com
 vpn.ac
 vpn.cjb.net
 vpn.net
@@ -7741,6 +7760,7 @@ workers.dev
 workersthebig.net
 workflow.is
 workflowy.com
+workos.imgix.net
 worldcat.org
 worldjournal.com
 worldpopulationreview.com
