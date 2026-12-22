@@ -94,6 +94,7 @@ aicode.googleapis.com
 aida.googleapis.com
 aidc.com.tw
 aidemos.meta.com
+aigc.s3.amazonaws.com
 aihub.top
 aihubmix.com
 aiosearch.com
@@ -105,6 +106,7 @@ airitilibrary.com
 airtable.com
 airuniversity.af.edu
 airvpn.org
+aisandbox-pa-webchannel.clients6.google.com
 aisandbox-pa.googleapis.com
 aisex.com
 aistudio.google.com
@@ -375,6 +377,10 @@ areca-backup.org
 arena.ai
 arena.taipei
 arethusa.su
+ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com
+ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com
+ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com
+ark.ap-southeast.bytepluses.com
 arlingtoncemetery.mil
 armorgames.com
 army.mil
@@ -393,6 +399,8 @@ asacp.org
 asdfg.jp
 asg.to
 asia-gaming.com
+asia-northeast1-texttospeech.googleapis.com
+asia-southeast1-texttospeech.googleapis.com
 asiaharvest.org
 asianage.com
 asianews.it
@@ -801,7 +809,6 @@ broadpressinc.com
 brockbbs.com
 brookings.edu
 browser-intake-datadoghq.com
-browser-intake-us5-datadoghq.com
 brucewang.net
 brutaltgp.com
 bsky.app
@@ -931,6 +938,7 @@ carmotorshow.com
 carousell.com.hk
 carrd.co
 carryzhou.com
+cartesia.ai
 cartoonmovement.com
 casadeltibetbcn.org
 casatibet.org.mx
@@ -998,6 +1006,7 @@ cdcparty.com
 cdef.org
 cdig.info
 cdjp.org
+cdn-luma.com
 cdn-spotify-experiments.conductrics.com
 cdn-telegram.org
 cdn.angruo.com
@@ -1005,6 +1014,7 @@ cdn.growthbook.io
 cdn.optimizely.com
 cdn.segment.com
 cdn.usefathom.com
+cdn.wanxai.com
 cdn.workos.com
 cdnews.com.tw
 cdnst.net
@@ -1339,6 +1349,7 @@ commandarms.com
 commandcode.ai
 comments.app
 commentshk.com
+commerce-api-sg.capcut.com
 communistcrimes.org
 communitychoicecu.com
 comodoca.com
@@ -1352,6 +1363,8 @@ console.groq.com
 console.typesafe.ai
 constitutionalism.solutions
 contactmagazine.net
+content-texttospeech.googleapis.com
+content-texttospeech.mtls.googleapis.com
 content.jwplatform.com
 content.office.net
 contest.com
@@ -1458,6 +1471,7 @@ cursorapi.com
 cursorvm.com
 curvefish.com
 cusp.hk
+customvoice.api.speech.microsoft.com
 cusu.hk
 cutout.pro
 cutscenes.net
@@ -1581,6 +1595,7 @@ deck.new
 decodet.co
 deepai.org
 deepdiscount.com
+deepgram.com
 deepinfra.com
 deepmind.com
 deepmind.google
@@ -1794,6 +1809,7 @@ dnscrypt.org
 dnsimple.com
 dnsrd.com
 dnssec.net
+dnznrvs05pmza.cloudfront.net
 doc.new
 docker.com
 docker.io
@@ -1815,6 +1831,8 @@ dolf.org.hk
 dollf.com
 domain.club.tw
 domaintoday.com.au
+domoai.app
+domoai.com
 donga.com
 dongtaiwang.net
 dongyangjing.com
@@ -1851,6 +1869,7 @@ dragonex.io
 dragonsprings.org
 dreamamateurs.com
 dreamgen.com
+dreamina.capcut.com
 drepung.org
 drgan.net
 dribbble.com
@@ -1875,6 +1894,7 @@ dtvce.com
 dtwang.org
 duanzhihu.com
 dubox.com
+dubverse.ai
 duck.ai
 duck.com
 duckdns.org
@@ -1888,6 +1908,7 @@ duihuahrjournal.org
 dumb1.com
 dunyabulteni.net
 duoweitimes.com
+dupdub.com
 duping.net
 duplicati.com
 dupola.com
@@ -1967,6 +1988,7 @@ edgeservices.bing.com
 edgesuite.net
 edicypages.com
 edigest.hk
+edit-api-sg.capcut.com
 edmontonservice.com
 edns.biz
 edoors.com
@@ -2087,11 +2109,13 @@ etowns.org
 etsy.com
 ettoday.net
 etvonline.hk
+eu-texttospeech.googleapis.com
 eucasino.com
 eulam.com
 eurekavpt.com
 euronews.com
 europa.eu
+europe-west2-texttospeech.googleapis.com
 evchk.wikia.org
 even.stream
 events.statsigapi.net
@@ -2145,7 +2169,11 @@ faith100.org
 faithfuleye.com
 faiththedog.info
 fakku.net
+fal.ai
+fal.media
+fal.run
 fallenark.com
+falrun.com
 falsefire.com
 falun-co.org
 falun-ny.net
@@ -2303,6 +2331,7 @@ flipkart.com
 flitto.com
 flnet.org
 flog.tw
+flova.ai
 flow.google
 flow.google.com
 flowgpt.com
@@ -2613,6 +2642,7 @@ from-sd.com
 fromchinatousa.net
 frommel.net
 frontend-apps-multi-region.workos.com
+frontier-sg.capcut.com
 frontlinedefenders.org
 frootvpn.com
 froth.zone
@@ -3077,6 +3107,7 @@ hackmd.io
 hackthatphone.net
 hahlo.com
 haijiao.com
+hailuoai.video
 haiwaikan.com
 hakkatv.org.tw
 halktv.com.tr
@@ -3171,6 +3202,7 @@ heungkongdiscuss.com
 hexieshe.com
 hexieshe.xyz
 hexxeh.net
+heygen.ai
 heygen.com
 heyuedi.com
 heyzo.com
@@ -3194,6 +3226,7 @@ hidemy.name
 hidemyass.com
 hidemycomp.com
 higfw.com
+higgsfield.ai
 highpeakspureearth.com
 highrockmedia.com
 hightail.com
@@ -3549,6 +3582,7 @@ imageflea.com
 imageglass.org
 images-daznservices-com.cdn.ampproject.org
 images-gaytube.com
+images.higgs.ai
 images.workoscdn.com
 imageshack.us
 imagevenue.com
@@ -3557,6 +3591,7 @@ imagine.meta.com
 imago-images.com
 imb.org
 imdb.com
+img-1336283408.cos.accelerate.myqcloud.com
 img.ly
 imgasd.com
 imgchili.net
@@ -3628,6 +3663,7 @@ intl-rcd.iqiyi.com
 intl-subscription.iqiyi.com
 intl.iqiyi.com
 investing.com
+invideo.io
 invidio.us
 inxian.com
 io.io
@@ -3929,6 +3965,8 @@ khc.edu.tw
 khmusic.com.tw
 kichiku-doujinko.com
 kicu.tv
+kie.ai
+kieai.redpandaai.co
 kik.com
 killwall.com
 kilmeadeandfriends.com
@@ -3981,6 +4019,7 @@ korenan2.com
 kpkuang.org
 kqes.net
 kraken.com
+krea.ai
 krtco.com.tw
 krypt.com
 ksdl.org
@@ -4222,6 +4261,8 @@ lsmradio.com
 lsmwebcast.com
 lsxszzg.com
 ltn.com.tw
+ltx.io
+ltx.studio
 luckydesigner.space
 luckymobile.ca
 ludepress.com
@@ -4608,6 +4649,7 @@ multiply.com
 multiproxy.org
 multiupload.com
 mummysgold.com
+murf.ai
 murmur.tw
 muscdn.com
 muse.ai
@@ -4940,6 +4982,7 @@ nobelprize.org
 nobodycanstop.us
 nodeseek.com
 nofile.io
+noiz.ai
 nokogiri.org
 nokola.com
 nomadlandmovie.ch
@@ -4950,6 +4993,7 @@ nordstromimage.com
 nordstrommedia.com
 nordstromrack.com
 nordvpn.com
+northamerica-northeast1-texttospeech.googleapis.com
 nos.nl
 note.com
 notebook.google
@@ -5087,6 +5131,9 @@ ogaoga.org
 ogate.org
 ohchr.org
 ohmyrss.com
+oiioii.ai
+oiioii.art
+oiioii.tv
 oikos.com.tw
 oiktv.com
 oizoblog.com
@@ -5240,7 +5287,10 @@ ozvoice.org
 ozxw.com
 ozyoyo.com
 p-cdn.us
+p16-dreamina-sign-sg.ibyteimg.com
+p16-seeyou-sg.ibyteimg.com
 p16-tiktokcdn-com.akamaized.net
+p19-dreamina-sign-sg.ibyteimg.com
 pachosting.com
 pacificpoker.com
 packetix.net
@@ -5420,6 +5470,7 @@ pixiv.net
 pixivsketch.net
 pixnet.in
 pixnet.net
+pixverse.ai
 pk.com
 pki.goog
 pkqjiasu.com
@@ -5737,6 +5788,7 @@ rapidvpn.com
 rarbgprx.org
 raremovie.cc
 raremovie.net
+rask.ai
 rateyourmusic.com
 rationalwiki.org
 rawgit.com
@@ -5803,6 +5855,7 @@ repl.co
 repl.it
 replicate.com
 replicate.delivery
+replicateassets.com
 replit.app
 replit.com
 replit.dev
@@ -5887,8 +5940,10 @@ rukor.org
 rule34.us
 rule34.xxx
 rule34video.com
+rum.browser-intake-datadoghq.com
 rumble.com
 runbtx.com
+runway-static-assets.s3.amazonaws.com
 runway.com
 runwayml.com
 rushbee.com
@@ -5967,6 +6022,8 @@ scramble.io
 screens-lab.jp
 scribd.com
 scriptspot.com
+seaart.ai
+seaart.me
 seapuff.com
 search.com
 search.xxx
@@ -6026,6 +6083,8 @@ sexinsex.net
 sextvx.com
 sf.net
 sf16-short-sg.bytedapm.com
+sf16-web-login-neutral.capcutstatic.com
+sf16-web-tos-buz.capcutstatic.com
 sfileydy.com
 sfshibao.com
 sftindia.org
@@ -6166,6 +6225,7 @@ skyking.com.tw
 skykiwi.com
 skynet.be
 skype.com
+skyreels.ai
 skyvegas.com
 skyxvpn.com
 sl-reverse.com
@@ -6292,6 +6352,10 @@ sparkpool.com
 spatial.io
 spb.com
 speakerdeck.com
+speech.azure.us
+speech.microsoft.com
+speechify.ai
+speechify.com
 speedcat.me
 speeddreamride.com
 speedfantasybid.com
@@ -6383,7 +6447,9 @@ starwarsgalacticstarcruiser.com
 starwarskids.com
 state.gov
 static-economist.com
+static-oiioii-sg.hogiai.cn
 static-qobuz.com
+static.aiquickdraw.com
 static.cloudflareinsights.com
 static.pocketcasts.com
 statically.io
@@ -6564,6 +6630,7 @@ tapatalk.com
 tapbots.com
 tapbots.net
 tapnow.ai
+tapnow.plus
 taptap.io
 taptap.tw
 taragana.com
@@ -6630,6 +6697,8 @@ telegraph.co.uk
 telemundo.com
 telesco.pe
 tellme.pw
+tempfile.aiquickdraw.com
+tempfile.redpandaai.co
 temu.com
 tenacy.com
 tenor.com
@@ -6643,6 +6712,8 @@ testonfox.com
 tew.org
 textnow.com
 textnow.me
+texttospeech.googleapis.com
+texttospeech.mtls.googleapis.com
 tfc-taiwan.org.tw
 tfd.org.tw
 tfhub.dev
@@ -6914,6 +6985,8 @@ topnews.in
 topshareware.com
 toptip.ca
 toptoon.net
+topview.ai
+topviewai.app
 tor.eff.org
 tora.to
 torcn.com
@@ -6982,6 +7055,8 @@ tsunagarumon.com
 tt-rss.org
 tt1069.com
 ttl.com.tw
+tts.speech.azure.us
+tts.speech.microsoft.com
 tttan.com
 ttv.com.tw
 ttvnw.net
@@ -7159,6 +7234,7 @@ tybio.com.tw
 tycool.com
 tynt.com
 typcn.com
+typecast.ai
 typekit.net
 typepad.com
 typesafe.ai
@@ -7263,6 +7339,9 @@ urduvoa.com
 url.com.tw
 urlborg.com
 urlparser.com
+us-central1-speechifymobile.cloudfunctions.net
+us-central1-texttospeech.googleapis.com
+us-texttospeech.googleapis.com
 us-west-2.amazonaws.com
 us.to
 usacn.com
@@ -7315,6 +7394,7 @@ v.smtcdns.com
 v.smtcdns.net
 v0.app
 v0.dev
+v16-cc.capcut.com
 v2.help
 v2.hysteria.network
 v2ex.co
@@ -7382,8 +7462,12 @@ videopediaworld.com
 videopress.com
 videos-f.jwpsrv.com
 vidinfo.org
+vidnoz.com
 vidol.tv
+vidu.com
+vidu.studio
 vietdaikynguyen.com
+viggle.ai
 vijayatemple.org
 vikacg.com
 viki.com
@@ -7461,6 +7545,7 @@ vocativ.com
 vocn.tv
 vocus.cc
 vod360.net
+voice.speech.microsoft.com
 voice.telephony.goog
 voicettank.org
 vot.org
@@ -7555,6 +7640,7 @@ wallzhihu.com
 waltermartin.com
 waltermartin.org
 wan-press.org
+wan.video
 wanderinghorse.net
 wangafu.net
 wangjinbo.org
@@ -7582,6 +7668,7 @@ watchout.tw
 wattpad.com
 wav.tv
 waveprotocol.org
+wavespeed.ai
 waybig.com
 waymo.com
 wbrks.com
