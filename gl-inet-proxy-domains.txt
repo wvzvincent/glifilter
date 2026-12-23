@@ -114,6 +114,7 @@ ait.org.tw
 aiv-cdn.net
 aiv-cdn.net.c.footprint.net
 aiv-delivery.net
+aiva.ai
 aiweiwei.com
 aiweiweiblog.com
 ajsands.com
@@ -581,6 +582,7 @@ bcvcdn.com
 bdsmvideos.net
 beaconevents.com
 bearteach.com
+beatoven.ai
 beautyandthebeastmusical.co.uk
 bebo.com
 beeg.com
@@ -1236,6 +1238,7 @@ claudepages.dev
 claudestudio.com
 claudeusercontent.com
 clawhub.ai
+clawhub.com
 clb.org.hk
 cleansite.biz
 cleansite.info
@@ -2017,6 +2020,7 @@ electrek.co
 elevenlabs.com
 elevenlabs.io
 elevenlabsusercontent.com
+elevenmusic.io
 elgoog.im
 ellawine.org
 elpais.com
@@ -2336,6 +2340,7 @@ flow.google
 flow.google.com
 flowgpt.com
 flowhongkong.net
+flowmusic.app
 fls-na.amazon.com
 flxvpn.net
 flypool.org
@@ -3121,7 +3126,9 @@ hanminzu.org
 hanunyi.com
 hao.news
 happy-vpn.com
+happyhorse.com
 happyon.jp
+happywan.com
 haproxy.org
 hardsextube.com
 harunyahya.com
@@ -4242,6 +4249,8 @@ lorenzetti.com.br
 lotsawahouse.org
 lotuslight.org.hk
 lotuslight.org.tw
+loudly.com
+loudme.ai
 lovable.app
 lovable.dev
 lovableproject.com
@@ -4296,6 +4305,7 @@ madou.club
 madrau.com
 madthumbs.com
 magic-net.info
+magnific.ai
 magnific.com
 mahabodhi.org
 mahjongsoul.com
@@ -4649,6 +4659,7 @@ multiply.com
 multiproxy.org
 multiupload.com
 mummysgold.com
+mureka.ai
 murf.ai
 murmur.tw
 muscdn.com
@@ -4656,6 +4667,7 @@ muse.ai
 mushymush.tv
 musicade.net
 musical.ly
+musicgpt.com
 musixmatch.com
 muslimvideo.com
 muthos.com
@@ -5003,6 +5015,7 @@ notebooklm.google
 notebooklm.google.com
 notebooklm.googleapis.com
 notegpt.io
+notegpt.jp
 notepad-plus-plus.org
 notion.so
 nottinghampost.com
@@ -5589,6 +5602,7 @@ privoxy.org
 proactivebackend-pa.googleapis.com
 procopytips.com
 prod.hjholdings.tv
+producer.ai
 production-copilot-host-austriaeast.webpubsub.azure.com
 production-copilot-host-centralus-02.webpubsub.azure.com
 production-copilot-host-centralus.webpubsub.azure.com
@@ -5598,6 +5612,7 @@ production-copilot-host-westus3.webpubsub.azure.com
 production-copilot-host.webpubsub.azure.com
 production-openaicom-storage.azureedge.net
 project-syndicate.org
+prompt-to-audio.lovable.app
 prompthero.com
 pronstore.com
 prosciana.com
@@ -5878,6 +5893,7 @@ rfaweb.org
 rferl.org
 rfi.fr
 rfi.my
+riffusion.com
 rightbtc.com
 rigpa.org
 riku.me
@@ -6304,6 +6320,7 @@ solscan.io
 solv.finance
 somee.com
 sonatype.org
+sonauto.ai
 songjianjun.com
 sonicbbs.cc
 sonidodelaesperanza.org
@@ -6329,6 +6346,7 @@ soundcloud.com
 soundcloudmail.com
 soundofhope.kr
 soundon.fm
+soundraw.io
 soup.io
 soupofmedia.com
 sourceforge.net
@@ -6427,6 +6445,7 @@ sstmlt.moe
 sstmlt.net
 st.luluku.pw
 stability.ai
+stableaudio.com
 stackoverflow.com
 stage64.hk
 standard.co.uk
@@ -7021,6 +7040,7 @@ trakt.tv
 translate.goog
 transparency.org
 travelinkcard.com
+treblo.com
 treemall.com.tw
 trello.com
 trendsmap.com
@@ -7083,6 +7103,8 @@ tumblr.co
 tumblr.com
 tumutanzi.com
 tumview.com
+tunee.ai
+tunee.net
 tunein.com
 tunnelbear.com
 tunnelblick.net
@@ -7888,6 +7910,7 @@ wuyanblog.com
 wwe.com
 wwitv.com
 www.bing.com
+www.clawhub.com
 www.lamenhu.com
 www.orchidbbs.com
 www.taup.org.tw
