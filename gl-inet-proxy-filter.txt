@@ -268,6 +268,7 @@ anthropic.com.cn
 anthropic.team
 anti1984.com
 antichristendom.com
+antigravity-cli-auto-updater-974169037036.us-central1.run.app
 antigravity-pa.googleapis.com
 antigravity-unleash.goog
 antigravity.google
@@ -2998,6 +2999,7 @@ goodreads.com
 goodtv.com.tw
 goodtv.tv
 goofind.com
+google.ai
 googlevideo.com
 gopetition.com
 goproxing.net
@@ -3831,6 +3833,7 @@ jeanyim.com
 jetbra.in
 jetbrains.ai
 jetos.com
+jetski-webchannel.googleapis.com
 jex.com
 jfqu36.club
 jfqu37.xyz
@@ -4126,6 +4129,7 @@ lflinkup.com
 lflinkup.net
 lflinkup.org
 lfpcontent.com
+lh3.googleusercontent.com
 lhakar.org
 lhasocialwork.org
 li.taipei
