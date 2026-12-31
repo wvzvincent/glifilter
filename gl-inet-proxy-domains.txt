@@ -27,6 +27,7 @@ accim.org
 accountboy.com
 accountkit.com
 aceros-de-hispania.com
+acestudio.ai
 acevpn.com
 acg.mn
 acg.rip
@@ -128,6 +129,7 @@ akiba-web.com
 akile.io
 akinator.com
 akmcdnoversea-tw.inter.ptqy.gitv.tv
+akool.com
 akow.org
 al-islam.com
 al-qimmah.net
@@ -363,6 +365,7 @@ appspot.com
 appsto.re
 aptoide.com
 aqi.aqicn.org
+arcads.ai
 arcgis.com
 archive-it.org
 archive.fo
@@ -388,6 +391,8 @@ ark.ap-southeast.bytepluses.com
 arlingtoncemetery.mil
 armorgames.com
 army.mil
+arpeggi-prod-public.s3.us-west-2.amazonaws.com
+arpeggi.io
 arstechnica.net
 art4tibet1998.org
 arte.tv
@@ -770,6 +775,7 @@ booktopia.com.au
 bookwalker.com.tw
 boomplay.com
 boomssr.com
+boomy.com
 bootstrapcdn.com
 borgenmagazine.com
 bot.nu
@@ -933,6 +939,8 @@ capcut.com
 capcutapi.com
 capcutapi.us
 capcutstatic.com
+captions-cdn.xyz
+captions.ai
 carabinasypistolas.com
 cardinalkungfoundation.org
 careerengine.us
@@ -1424,6 +1432,7 @@ crd-net.org
 creader.com
 creaders.net
 creadersnet.com
+creatify.ai
 creativelab5.com
 crewai.com
 crisp.chat
@@ -1493,6 +1502,11 @@ cynscribe.com
 cytode.us
 cz.cc
 d-fukyu.com
+d-id-animations-prod.s3.us-west-2.amazonaws.com
+d-id-clips-prod.s3.us-west-2.amazonaws.com
+d-id-public-bucket.s3.us-west-2.amazonaws.com
+d-id-talks-prod.s3.us-west-2.amazonaws.com
+d-id.com
 d.cash
 d.pr
 d0z.net
@@ -2338,6 +2352,8 @@ flipkart.com
 flitto.com
 flnet.org
 flog.tw
+flora.ai
+florafauna.ai
 flova.ai
 flow.google
 flow.google.com
@@ -3180,6 +3196,7 @@ heavy-r.com
 hec.su
 hecaitou.net
 hechaji.com
+hedra.com
 heeact.edu.tw
 hegre-art.com
 heix.pp.ru
@@ -3999,6 +4016,8 @@ kinokuniya.com
 kir.jp
 kiro.dev
 kissjav.com
+kits.ai
+kitsstorage.com
 kiwi.kz
 kiwix.org
 kk-whys.co.jp
@@ -4123,7 +4142,6 @@ level-plus.net
 lexica.art
 lf16-effectcdn.byteeffecttos-g.com
 lf16-pkgcdn.pitaya-clientai.com
-lf3-static.bytednsdoc.com
 lflink.com
 lflinkup.com
 lflinkup.net
@@ -4531,6 +4549,7 @@ minkch.com
 minzhuhua.net
 minzhuzhanxian.com
 minzhuzhongguo.org
+mirage.app
 miraheze.org
 mirdc.org.tw
 miroguide.com
@@ -4657,6 +4676,7 @@ mt.co.kr
 mthruf.com
 mtvnservices.com
 mtw.tl
+mubert.com
 mubi.com
 muchosucko.com
 mudvod.tv
@@ -5253,6 +5273,7 @@ openwebster.com
 openwrt.org
 opera.com
 opus-gaming.com
+opus.pro
 oraclecloud.com
 organcare.org.tw
 organharvestinvestigation.net
@@ -5537,6 +5558,7 @@ poland.tw
 politicalchina.org
 politicalconsultation.org
 politiscales.net
+pollo.ai
 poloniex.com
 polygon.com
 polymarket.com
@@ -5899,6 +5921,8 @@ rfaweb.org
 rferl.org
 rfi.fr
 rfi.my
+rh-hk-canvas-files.xiaoyaoyou.com
+rh-hk-images.xiaoyaoyou.com
 riffusion.com
 rightbtc.com
 rigpa.org
@@ -5965,6 +5989,7 @@ rule34video.com
 rum.browser-intake-datadoghq.com
 rumble.com
 runbtx.com
+runninghub.ai
 runway-static-assets.s3.amazonaws.com
 runway.com
 runwayml.com
@@ -6461,7 +6486,6 @@ stanford.edu
 star-brasil.com
 star-latam.com
 starfishfx.com
-starling.zijieapi.com
 starott.com
 starp2p.com
 starplus.com
@@ -6531,6 +6555,8 @@ stupidvideos.com
 stweetly.com
 subacme.rerouted.org
 subhd.tv
+submagic.co
+submagic.pro
 substack.com
 successfn.com
 sueddeutsche.de
@@ -6690,6 +6716,7 @@ tcpspeed.co
 tcpspeed.com
 tcsofbc.org
 tcsovi.org
+tdacestudio.com
 tdesktop.com
 tdm.com.mo
 teachparentstech.org
@@ -7044,6 +7071,7 @@ tradeup.com
 tradingview.com
 trae-api-sg.mchost.guru
 trae.ai
+traecdn.ai
 trakt.tv
 translate.goog
 transparency.org
@@ -7708,6 +7736,8 @@ wealth.com.tw
 wearehairy.com
 wearn.com
 weather.com.hk
+weave.figma.com
+weavy.ai
 web.dev
 web2project.net
 webbang.net
@@ -7871,6 +7901,7 @@ woopie.tv
 wordpress.com
 work2icu.org
 workatruna.com
+workbuddy.ai
 workerdemo.org.hk
 workerempowerment.org
 workers.dev
